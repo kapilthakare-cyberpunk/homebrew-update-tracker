@@ -100,5 +100,3261 @@
     "name": "proxybridge",
     "desc": "Proxy client with per-application traffic routing rules",
     "use_case": "Install and configure proxybridge: Proxy client with per-application traffic routing rules for development workflows"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "abtop",
+    "desc": "Terminal monitor for AI coding agent sessions",
+    "homepage": "https://github.com/graykode/abtop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ade",
+    "desc": "Graph construction, manipulation, and processing framework",
+    "homepage": "https://github.com/opencv/ade",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "agent-deck",
+    "desc": "Terminal command center for AI coding agents",
+    "homepage": "https://github.com/asheshgoplani/agent-deck",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "agent-desktop",
+    "desc": "Native desktop automation CLI for AI agents",
+    "homepage": "https://agent-browser.dev/desktop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "agrum",
+    "desc": "C++ Library for Probabilistic Graphical Models",
+    "homepage": "https://pyagrum.gitlab.io/agrum/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "all-smi",
+    "desc": "GPU monitoring tool for NVIDIA/Jetson/Apple Silicon/Tenstorrent",
+    "homepage": "https://github.com/lablup/all-smi",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "android-file-transfer-linux",
+    "desc": "Command-line MTP client for Android and other MTP devices",
+    "homepage": "https://whoozle.github.io/android-file-transfer-linux/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "annotsv",
+    "desc": "Annotation and ranking of structural variations",
+    "homepage": "https://lbgi.fr/AnnotSV/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "apicula",
+    "desc": "Open source tools for Gowin FPGAs",
+    "homepage": "https://github.com/YosysHQ/apicula",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "apkid",
+    "desc": "Android application identifier for compilers, packers, and obfuscators",
+    "homepage": "https://github.com/rednaga/APKiD",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "arcane-cli",
+    "desc": "Command-line client for the Arcane Docker management platform",
+    "homepage": "https://getarcane.app",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "arm-optimized-routines",
+    "desc": "Optimized implementations of various library functions for Arm processors",
+    "homepage": "https://github.com/ARM-software/optimized-routines",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ascelerate",
+    "desc": "Command-line tool for the App Store Connect API",
+    "homepage": "https://ascelerate.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "baysor",
+    "desc": "Bayesian segmentation of imaging-based spatial transcriptomics data",
+    "homepage": "https://github.com/kharchenkolab/Baysor",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "beszel",
+    "desc": "Lightweight server monitoring with historical data, Docker stats, and alerts",
+    "homepage": "https://beszel.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "beszel-agent",
+    "desc": "Agent for the Beszel lightweight server monitoring platform",
+    "homepage": "https://beszel.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "bitbucket-cli",
+    "desc": "CLI for Bitbucket Cloud and Data Center",
+    "homepage": "https://github.com/avivsinai/bitbucket-cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "blint",
+    "desc": "Security linter and SBOM generator for binaries",
+    "homepage": "https://github.com/owasp-dep-scan/blint",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "bqlog",
+    "desc": "Cross-language logging library",
+    "homepage": "https://github.com/Tencent/BqLog",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "buildkite",
+    "desc": "Work with Buildkite from the command-line",
+    "homepage": "https://github.com/buildkite/cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "calcure",
+    "desc": "Modern TUI calendar and task manager",
+    "homepage": "https://anufrievroman.gitbook.io/calcure",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "cellpose",
+    "desc": "Generalist algorithm for cell and nucleus segmentation",
+    "homepage": "https://www.cellpose.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "chisel-ubuntu",
+    "desc": "Carve and cut Debian packages into slices",
+    "homepage": "https://github.com/canonical/chisel",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "csound-plugins",
+    "desc": "Additional opcodes for Csound",
+    "homepage": "https://github.com/csound/plugins",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ctcache",
+    "desc": "Cache for clang-tidy static analysis results",
+    "homepage": "https://github.com/matus-chochlik/ctcache",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "curl-impersonate",
+    "desc": "Curl build that makes HTTP requests look like they came from a real browser",
+    "homepage": "https://curl-impersonate.readthedocs.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "cx",
+    "desc": "CLI for querying and managing Coralogix observability data",
+    "homepage": "https://github.com/coralogix/cx-cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "cymbal",
+    "desc": "Language-agnostic code navigation CLI powered by tree-sitter",
+    "homepage": "https://github.com/1broseidon/cymbal",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ddns-updater",
+    "desc": "Lightweight universal DDNS Updater program",
+    "homepage": "https://github.com/qdm12/ddns-updater",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "deja",
+    "desc": "Predictive ghost-text autosuggestions for zsh",
+    "homepage": "https://github.com/Giammarco-Ferranti/deja",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "dekit",
+    "desc": "Process manager for dev and prod",
+    "homepage": "https://dekit.run",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "dep-scan",
+    "desc": "Security and risk audit tool for project dependencies and container images",
+    "homepage": "https://github.com/owasp-dep-scan/dep-scan",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "designcraft-cli",
+    "desc": "Headless DesignCraft CLI and MCP server to script, export and validate layouts",
+    "homepage": "https://getartcraft.com/apps/designcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "dezoomify-cli",
+    "desc": "Download zoomable images from museum websites, image galleries, and map viewers",
+    "homepage": "https://dezoomify.ophir.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "diffle",
+    "desc": "Keyboard-first diff viewer with LSP support and GitHub integration",
+    "homepage": "https://github.com/moritzwilksch/diffle",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "discordchatexporter",
+    "desc": "Saves Discord chat logs to a file",
+    "homepage": "https://github.com/Tyrrrz/DiscordChatExporter",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "dnswire",
+    "desc": "Library for encoding/decoding different DNS encapsulations",
+    "homepage": "https://codeberg.org/DNS-OARC/dnswire",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "doltlite",
+    "desc": "SQLite fork with Git-style version control via prolly trees",
+    "homepage": "https://github.com/dolthub/doltlite",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "dotnet@10",
+    "desc": ".NET Core",
+    "homepage": "https://dotnet.microsoft.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "drydock",
+    "desc": "Dashboard for a fleet of Git repositories",
+    "homepage": "https://github.com/yetidevworks/drydock",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "emeraldian",
+    "desc": "Terminal UI for Obsidian vaults, with a graph and an assistant",
+    "homepage": "https://github.com/iamrohithrnair/emeraldian",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "engram",
+    "desc": "Persistent memory system for AI coding agents",
+    "homepage": "https://engram.gentlemanprogramming.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "entire-cli",
+    "desc": "Capture AI agent sessions in your Git workflow",
+    "homepage": "https://entire.com",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "erpc",
+    "desc": "Fault-tolerant RPC proxy with re-org-aware permanent caching",
+    "homepage": "https://docs.erpc.cloud/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "filmcraft-cli",
+    "desc": "Headless FilmCraft CLI and MCP server to edit, render and export video projects",
+    "homepage": "https://getartcraft.com/apps/filmcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "gam",
+    "desc": "Command-line management for Google Workspace",
+    "homepage": "https://github.com/GAM-team/GAM",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "gemini-api-cli",
+    "desc": "CLI for Gemini models, media generation, and managed agents",
+    "homepage": "https://github.com/google-gemini/gemini-api-cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "gitea-cli",
+    "desc": "Official command-line tool for Gitea",
+    "homepage": "https://gitea.com/gitea/cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "gitea-importer",
+    "desc": "CLI to migrate repositories from GitHub, GitLab and Gitea into Gitea",
+    "homepage": "https://gitea.com/gitea/importer",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "globus-cli",
+    "desc": "Command-line interface to Globus",
+    "homepage": "https://docs.globus.org/cli/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "goda",
+    "desc": "Go dependency analysis toolkit",
+    "homepage": "https://github.com/loov/goda",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "godu",
+    "desc": "Simple golang utility helping to discover large files/folders",
+    "homepage": "https://github.com/viktomas/godu",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "goleft",
+    "desc": "Tools for coverage and QC of BAM/CRAM files, including indexcov",
+    "homepage": "https://github.com/brentp/goleft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "goose-lang",
+    "desc": "Systems programming language with flat, pointer-free data structures",
+    "homepage": "https://aardappel.github.io/goose/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "gridcraft-cli",
+    "desc": "Headless GridCraft CLI and MCP server to inspect, convert and script workbooks",
+    "homepage": "https://getartcraft.com/apps/gridcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "gtk4-layer-shell",
+    "desc": "GTK4 library to create desktop components using the Layer Shell Wayland protocol",
+    "homepage": "https://github.com/wmww/gtk4-layer-shell",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "hoppr",
+    "desc": "Collects, processes and bundles components listed in CycloneDX SBOMs",
+    "homepage": "https://hoppr.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "icu4c@79",
+    "desc": "C/C++ and Java libraries for Unicode and globalization",
+    "homepage": "https://icu.unicode.org/home",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ikea-availability-checker",
+    "desc": "Check availability of IKEA products in stores and countries",
+    "homepage": "https://github.com/Ephigenia/ikea-availability-checker",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "jotter",
+    "desc": "Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX",
+    "homepage": "https://samox73.github.io/jotter/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "kanzo",
+    "desc": "Self-hosted kanban board and MCP server for coding agents",
+    "homepage": "https://github.com/emanuele-em/kanzo",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "knife",
+    "desc": "Reverse engineering toolkit for PE, ELF, and Mach-O binaries",
+    "homepage": "https://github.com/bl4ckr0ss3/knife",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "kontext",
+    "desc": "Identity, credentials, and governance for AI agents",
+    "homepage": "https://kontext.security",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "krunkit",
+    "desc": "CLI tool to start VMs with libkrun",
+    "homepage": "https://github.com/libkrun/krunkit",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ku",
+    "desc": "Keyboard-driven Kubernetes terminal interface",
+    "homepage": "https://github.com/bjarneo/ku",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "lan-orangutan",
+    "desc": "Self-hosted network scanner and device inventory with a web dashboard",
+    "homepage": "https://github.com/291-Group/LAN-Orangutan",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "levelrail",
+    "desc": "Command-line client for the Levelrail self-hosted deployment platform",
+    "homepage": "https://levelrail.com",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "libgovirt",
+    "desc": "GObject-based library to access oVirt REST API",
+    "homepage": "https://gitlab.gnome.org/GNOME/libgovirt",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "libkrun",
+    "desc": "Dynamic library providing KVM-based process isolation capabilities",
+    "homepage": "https://github.com/libkrun/libkrun",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "libkrunfw",
+    "desc": "Dynamic library bundling the guest payload consumed by libkrun",
+    "homepage": "https://github.com/libkrun/libkrunfw",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "libpkl",
+    "desc": "C library calling into Pkl's message passing API",
+    "homepage": "https://pkl-lang.org/main/current/libpkl/index.html",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "libxml++@2",
+    "desc": "C++ wrapper for libxml",
+    "homepage": "https://libxmlplusplus.github.io/libxmlplusplus/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "licensee",
+    "desc": "Detect under what license a project is distributed",
+    "homepage": "https://licensee.github.io/licensee/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "lightcraft-cli",
+    "desc": "Headless LightCraft CLI and MCP server to develop and export photos",
+    "homepage": "https://getartcraft.com/apps/lightcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "llamastash",
+    "desc": "Terminal-native local LLM orchestrator and proxy",
+    "homepage": "https://github.com/llamastash/llamastash",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "localsend-cli",
+    "desc": "Terminal client for sending files between nearby devices",
+    "homepage": "https://localsend.org",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "lovable-oj",
+    "desc": "Experimental next generation frontend tooling",
+    "homepage": "https://github.com/lovablelabs/oj",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "lsoff",
+    "desc": "List listening TCP and UDP ports",
+    "homepage": "https://github.com/yutat23/lsoff",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "macpow",
+    "desc": "Real-time power consumption monitor for Apple Silicon Macs",
+    "homepage": "https://github.com/k06a/macpow",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "mailtrap-local",
+    "desc": "Local email sandbox with SMTP server, web UI, and JSON API",
+    "homepage": "https://github.com/mailtrap/mailtrap-local",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "maki",
+    "desc": "Efficient AI coding agent extendable by neovim-like Lua plugins",
+    "homepage": "https://maki.sh",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "mariadb@12.3",
+    "desc": "Drop-in replacement for MySQL",
+    "homepage": "https://mariadb.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "mcpc",
+    "desc": "Universal command-line client for the Model Context Protocol (MCP)",
+    "homepage": "https://github.com/apify/mcpc",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "mdspan",
+    "desc": "Reference implementation of mdspan targeting C++23",
+    "homepage": "https://github.com/kokkos/mdspan",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "memex",
+    "desc": "Index and search local agent conversation history",
+    "homepage": "https://github.com/nicosuave/memex",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "meow",
+    "desc": "High-performance, rule-based tunneling proxy kernel",
+    "homepage": "https://meow-rs.github.io/meow-rs/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "modflow6",
+    "desc": "USGS modular hydrologic model",
+    "homepage": "https://www.usgs.gov/software/modflow-6-usgs-modular-hydrologic-model",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "morphe",
+    "desc": "Desktop app and CLI for patching Android apps with Morphe",
+    "homepage": "https://github.com/MorpheApp/morphe-desktop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "muvm",
+    "desc": "Run programs from your system in a microVM",
+    "homepage": "https://github.com/AsahiLinux/muvm",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "nelm@1",
+    "desc": "Kubernetes deployment tool that manages and deploys Helm Charts",
+    "homepage": "https://github.com/werf/nelm",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "netbird",
+    "desc": "Securely connects across any network with one identity-based platform",
+    "homepage": "https://netbird.io",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "nextpnr-himbaechel",
+    "desc": "Portable FPGA place and route tool for Gowin FPGAs",
+    "homepage": "https://github.com/YosysHQ/nextpnr",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ng-log",
+    "desc": "C++ library for application-level logging",
+    "homepage": "https://ng-log.github.io/ng-log/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "nogon",
+    "desc": "Self-hosted search engine for your browsing history",
+    "homepage": "https://nogon.eu/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "noodle",
+    "desc": "Terminal REST client with file-based collections",
+    "homepage": "https://noodlerest.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "openshell",
+    "desc": "Safe, private runtime for autonomous AI agents",
+    "homepage": "https://docs.nvidia.com/openshell/latest/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "openssh-sk-provider",
+    "desc": "Standalone FIDO2 SecurityKeyProvider (sk-libfido2) for the system OpenSSH",
+    "homepage": "https://www.openssh.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "openssl@3.6",
+    "desc": "Cryptography and SSL/TLS Toolkit",
+    "homepage": "https://openssl-library.org",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "oscar64",
+    "desc": "C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502",
+    "homepage": "https://github.com/drmortalwombat/oscar64",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "otel-tui",
+    "desc": "Terminal OpenTelemetry viewer",
+    "homepage": "https://github.com/ymtdzzz/otel-tui",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "packslip",
+    "desc": "Signed release manifest for vendor binaries",
+    "homepage": "https://packslip.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "pdfcraft-cli",
+    "desc": "Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs",
+    "homepage": "https://getartcraft.com/apps/pdfcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "peekaboo",
+    "desc": "macOS screen capture, accessibility inspection and UI automation",
+    "homepage": "https://peekaboo.sh/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "percona-xtrabackup@8.4",
+    "desc": "Open source hot backup tool for InnoDB and XtraDB databases",
+    "homepage": "https://www.percona.com/software/mysql-database/percona-xtrabackup",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "pg_activity",
+    "desc": "Top-like interactive monitoring tool for PostgreSQL server activity",
+    "homepage": "https://github.com/dalibo/pg_activity",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "photocraft-cli",
+    "desc": "Headless PhotoCraft engine to convert, inspect and batch-edit images",
+    "homepage": "https://getartcraft.com/apps/photocraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "php@8.5",
+    "desc": "General-purpose scripting language",
+    "homepage": "https://www.php.net/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "planetiler",
+    "desc": "Flexible tool to build planet-scale vector tilesets from OpenStreetMap data fast",
+    "homepage": "https://github.com/onthegomap/planetiler",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "planoai",
+    "desc": "CLI for Plano",
+    "homepage": "https://github.com/katanemo/plano",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "portop",
+    "desc": "Terminal UI showing which processes are using TCP and UDP ports",
+    "homepage": "https://github.com/padovanl/portop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "postgresql@19",
+    "desc": "Object-relational database system",
+    "homepage": "https://www.postgresql.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "pypy3.12",
+    "desc": "Implementation of Python 3 in Python",
+    "homepage": "https://pypy.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "python-gdbm@3.15",
+    "desc": "Python interface to gdbm",
+    "homepage": "https://www.python.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "python-tk@3.15",
+    "desc": "Python interface to Tcl/Tk",
+    "homepage": "https://www.python.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "python@3.15",
+    "desc": "Interpreted, interactive, object-oriented programming language",
+    "homepage": "https://www.python.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "qdl",
+    "desc": "Flash firmware on Qualcomm-based devices via USB Emergency Download (EDL) mode",
+    "homepage": "https://github.com/linux-msm/qdl",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "rea",
+    "desc": "Reverse engineering CLI and MCP server for agents",
+    "homepage": "https://github.com/morluto/rea",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "regenie",
+    "desc": "Whole genome regression modelling of large genome-wide association studies",
+    "homepage": "https://rgcgithub.github.io/regenie/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "roborev",
+    "desc": "Background code review with AI agents",
+    "homepage": "https://roborev.io",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "rustfs-cli",
+    "desc": "S3-compatible command-line client written in Rust",
+    "homepage": "https://github.com/rustfs/cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "rustqc",
+    "desc": "Fast genomics quality control tools for sequencing data",
+    "homepage": "https://seqeralabs.github.io/RustQC/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ryl",
+    "desc": "Fast YAML linter and formatter written in Rust",
+    "homepage": "https://ryl-docs.pages.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sac",
+    "desc": "Seismic Analysis Code, Community Edition",
+    "homepage": "https://github.com/EarthScope/sac-community",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "safe-chain",
+    "desc": "Malware protection for npm, yarn, pnpm, pip, uv and other package managers",
+    "homepage": "https://github.com/AikidoSec/safe-chain",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sbom-tools",
+    "desc": "SBOM multi-tool: diff, quality, compliance, vulnerability tracking, VEXes, etc.",
+    "homepage": "https://sbom.tools",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sbomasm",
+    "desc": "Tool to assemble and edit SBOMs",
+    "homepage": "https://github.com/interlynk-io/sbomasm",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sbomqs",
+    "desc": "SBOM quality scorer and compliance checker",
+    "homepage": "https://github.com/interlynk-io/sbomqs",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sdrmm",
+    "desc": "Modular, client-server software-defined radio",
+    "homepage": "https://github.com/Newspicel/sdrminusminus",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "slivar",
+    "desc": "Filter and annotate genetic variants with expressions, for trios and cohorts",
+    "homepage": "https://github.com/brentp/slivar",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sniffles",
+    "desc": "Structural variant caller for long-read sequencing data",
+    "homepage": "https://github.com/fritzsedlazeck/Sniffles",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "spidermonkey@140",
+    "desc": "JavaScript-C Engine",
+    "homepage": "https://spidermonkey.dev",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sping",
+    "desc": "Real-time connectivity monitor with network diagnostics",
+    "homepage": "https://github.com/LambdaBytes/sping",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "sqlmux",
+    "desc": "Terminal database client with tmux-style panes and Vim keybindings",
+    "homepage": "https://github.com/kackerx/sqlmux",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ssh-tpm-agent",
+    "desc": "SSH agent for Trusted Platform Module (TPM) key storage",
+    "homepage": "https://github.com/Foxboron/ssh-tpm-agent",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "strobealign",
+    "desc": "Fast short-read aligner using dynamic seed size with strobemers",
+    "homepage": "https://github.com/ksahlin/strobealign",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "svt-jpegxs",
+    "desc": "JPEG XS codec",
+    "homepage": "https://github.com/OpenVisualCloud/SVT-JPEG-XS",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tennis",
+    "desc": "Print stylish CSV tables in your terminal",
+    "homepage": "https://github.com/gurgeous/tennis",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "texres",
+    "desc": "Fast TeX engine written in Rust",
+    "homepage": "https://github.com/leoliu0/texres",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tfswitch",
+    "desc": "Command-line tool to switch between Terraform versions",
+    "homepage": "https://tfswitch.warrensbox.com",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tidemail",
+    "desc": "TUI email client, supports IMAP, Gmail & Outlook OAuth",
+    "homepage": "https://github.com/allisonhere/tidemail",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tinycbor",
+    "desc": "Concise Binary Object Representation (CBOR) Library",
+    "homepage": "https://github.com/intel/tinycbor",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tinyframe",
+    "desc": "Minimalistic library for reading and writing the Frame Streams protocol",
+    "homepage": "https://codeberg.org/DNS-OARC/tinyframe",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "titus",
+    "desc": "High-performance secrets scanner",
+    "homepage": "https://github.com/praetorian-inc/titus",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "toit",
+    "desc": "High-level programming language and SDK",
+    "homepage": "https://toitlang.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tpcgen-cli",
+    "desc": "Fast TPC-H and TPC-DS data generator",
+    "homepage": "https://github.com/datafusion-contrib/tpcgen-rs",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "trimmomatic",
+    "desc": "Flexible read trimming tool for Illumina NGS data",
+    "homepage": "https://github.com/usadellab/Trimmomatic",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "tsuzuri",
+    "desc": "Block-based Markdown notebook for the terminal",
+    "homepage": "https://github.com/jaisuriya-11/tsuzuri",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "typdiff",
+    "desc": "Diff tool that generates Typst documents highlighting differences between inputs",
+    "homepage": "https://github.com/sou1118/typdiff",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "unixcw",
+    "desc": "Morse code tutor and command-line tools",
+    "homepage": "https://unixcw.sourceforge.net/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "upki",
+    "desc": "Implements platform-independent browser-grade certificate infrastructure",
+    "homepage": "https://github.com/rustls/upki",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "upmd",
+    "desc": "Run tasks and dependency-aware workflows from Markdown",
+    "homepage": "https://github.com/rezigned/upmd",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "uutils-grep",
+    "desc": "Cross-platform Rust rewrite of GNU grep",
+    "homepage": "https://uutils.org/grep/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "uutils-sed",
+    "desc": "Cross-platform Rust rewrite of GNU sed",
+    "homepage": "https://uutils.org/sed/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "vcfexpress",
+    "desc": "Filter and format VCF/BCF files with Lua expressions",
+    "homepage": "https://github.com/brentp/vcfexpress",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "vectorcraft-cli",
+    "desc": "Headless VectorCraft CLI and MCP server to convert, inspect and script artwork",
+    "homepage": "https://getartcraft.com/apps/vectorcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "verdict",
+    "desc": "Compute quality functions of 2 and 3-dimensional regions",
+    "homepage": "https://github.com/sandialabs/verdict",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "wavemon",
+    "desc": "Ncurses-based monitoring application for wireless network devices on Linux",
+    "homepage": "https://github.com/uoaerg/wavemon",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "wordcraft-cli",
+    "desc": "Headless WordCraft CLI and MCP server to convert, inspect and script documents",
+    "homepage": "https://getartcraft.com/apps/wordcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "worldmonitor",
+    "desc": "Command-line client for the World Monitor global intelligence API",
+    "homepage": "https://worldmonitor.app/docs/cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "wrangler",
+    "desc": "CLI tool for Cloudflare Workers",
+    "homepage": "https://developers.cloudflare.com/workers/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "xfr",
+    "desc": "Modern network bandwidth testing with TUI",
+    "homepage": "https://github.com/lance0/xfr",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "zig@0.16",
+    "desc": "Programming language designed for robustness, optimality, and clarity",
+    "homepage": "https://ziglang.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "ziggy",
+    "desc": "Data serialization language for expressing clear API messages, config files, etc",
+    "homepage": "https://ziggy-lang.io",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "zmij",
+    "desc": "Fast floating-point-to-string conversion library for C and C++",
+    "homepage": "https://github.com/vitaut/zmij",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "formula",
+    "name": "zvec-grep",
+    "desc": "Agent-friendly hybrid workspace search across code and non-code content",
+    "homepage": "https://github.com/zvec-ai/zvec-grep",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "agent-orchestrator",
+    "desc": "Supervisor for coding agents running in parallel Git worktrees",
+    "homepage": "https://orchestrator.inc/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "airbuild",
+    "desc": "AI agents that build iOS apps and handle App Store review",
+    "homepage": "https://air.build/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "alfred@5",
+    "desc": "Application launcher and productivity software",
+    "homepage": "https://www.alfredapp.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "anicraft",
+    "desc": "2D animation editor",
+    "homepage": "https://github.com/storytold/anicraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "anomaly-hex",
+    "desc": "On-device voice dictation",
+    "homepage": "https://anoma.ly/hex/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "anomaly-spaceman",
+    "desc": "Tiling window manager",
+    "homepage": "https://anoma.ly/spaceman/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "anydrag",
+    "desc": "Move any window by holding a modifier key and dragging anywhere on it",
+    "homepage": "https://github.com/XueshiQiao/AnyDrag",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "ardia",
+    "desc": "Chromium-based web browser with a vertical tab sidebar",
+    "homepage": "https://ardia.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "argo-books",
+    "desc": "Accounting software for small businesses",
+    "homepage": "https://argorobots.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "artcraft",
+    "desc": "Video crafting engine",
+    "homepage": "https://getartcraft.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "artcraft-launcher",
+    "desc": "Installer and updater for the Craft App Suite",
+    "homepage": "https://github.com/storytold/craft-launcher",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "audioroute",
+    "desc": "System and per-app audio capture tool",
+    "homepage": "https://audio-route.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "auto-tune-central",
+    "desc": "Software download manager for Antares products",
+    "homepage": "https://www.antarestech.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "avec",
+    "desc": "Email client for Gmail",
+    "homepage": "https://www.avec.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "azure-cli",
+    "desc": "Microsoft Azure CLI 2.0",
+    "homepage": "https://docs.microsoft.com/cli/azure/overview",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "bambu-studio@beta",
+    "desc": "3D model slicing software for 3D printers, maintained by Bambu Lab",
+    "homepage": "https://bambulab.com/en/download/studio",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "bambusuite",
+    "desc": "Software for laser cutting, blade cutting and pen drawing",
+    "homepage": "https://bambulab.com/en/download/suite",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "beat-link-trigger",
+    "desc": "Event trigger and show automation tool for Pioneer CDJs",
+    "homepage": "https://github.com/Deep-Symmetry/beat-link-trigger",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "betteraudio",
+    "desc": "Per-app volume, EQ and audio device control",
+    "homepage": "https://betteraudio.pro/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "bibigpt",
+    "desc": "AI video and audio summariser",
+    "homepage": "https://bibigpt.co/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "biscotti",
+    "desc": "Private meeting transcription",
+    "homepage": "https://biscottiapp.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "blave",
+    "desc": "Algorithmic trading and backtesting app using AI agents",
+    "homepage": "https://blave.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "blick",
+    "desc": "Video editor",
+    "homepage": "https://blickeditor.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "bloopemail",
+    "desc": "Email client",
+    "homepage": "https://bloop.email/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "buildin",
+    "desc": "Collaborative workspace for notes, documents and wikis",
+    "homepage": "https://buildin.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "byos",
+    "desc": "Companion app for Byos Secure Edge devices",
+    "homepage": "https://www.byos.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "bytemail",
+    "desc": "Email client with an AI assistant",
+    "homepage": "https://bytemailapp.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "cadcraft",
+    "desc": "Computer-aided design and drafting tool",
+    "homepage": "https://github.com/storytold/cadcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "capso",
+    "desc": "Screenshot and screen recording tool",
+    "homepage": "https://github.com/lzhgus/Capso",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "chapar",
+    "desc": "Native API client",
+    "homepage": "https://chapar.rest/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "clamshell",
+    "desc": "Keep the computer awake with the lid closed and the built-in display dark",
+    "homepage": "https://clamshell.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "claudoscope",
+    "desc": "Menu bar dashboard for Claude Code sessions",
+    "homepage": "https://claudoscope.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "cleeen",
+    "desc": "Disk cleaner",
+    "homepage": "https://cleeen.fehey.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "clipboard-remote",
+    "desc": "Share clipboard contents between devices over a local network",
+    "homepage": "https://www.ntwind.com/remote/clipboard.html",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "codeburn-app",
+    "desc": "Track AI coding token usage and cost",
+    "homepage": "https://codeburn.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "codeql-bundle",
+    "desc": "Semantic code analysis engine with precompiled standard query packs",
+    "homepage": "https://codeql.github.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "crest",
+    "desc": "Notch utility with widgets",
+    "homepage": "https://crestnotch.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "crest-browser",
+    "desc": "Open-source web browser",
+    "homepage": "https://crestbrowser.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "cuadriver",
+    "desc": "Background desktop automation driver for AI agents",
+    "homepage": "https://cua.ai/cua-driver",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "cyd",
+    "desc": "Archive and delete your data on social media platforms",
+    "homepage": "https://cyd.social/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "deckcraft",
+    "desc": "Presentation editor",
+    "homepage": "https://github.com/storytold/deckcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "designcraft",
+    "desc": "Page layout and publishing tool",
+    "homepage": "https://getartcraft.com/apps/designcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "deutschlandgpt",
+    "desc": "Desktop client for the DeutschlandGPT AI assistant",
+    "homepage": "https://www.deutschlandgpt.de/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "devtools",
+    "desc": "Collection of developer utilities",
+    "homepage": "https://github.com/me-shaon/devtools",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "dimble",
+    "desc": "Menu bar manager",
+    "homepage": "https://dimble.fif7y.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "diri",
+    "desc": "Terminal workspace for running coding agents in parallel",
+    "homepage": "https://diri.sh/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "dotnet-sdk@10",
+    "desc": "Developer platform",
+    "homepage": "https://www.microsoft.com/net/core#macos",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "effectcraft",
+    "desc": "Motion graphics and visual effects compositor",
+    "homepage": "https://getartcraft.com/apps/effectcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "emeet-studio",
+    "desc": "Companion app for EMEET webcams",
+    "homepage": "https://emeet.com/pages/software-service-downloads",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "emeetlink",
+    "desc": "Configuration utility for EMEET webcams and speakerphones",
+    "homepage": "https://emeet.com/pages/software-service-downloads",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "expose",
+    "desc": "Tunnel for sharing local web services",
+    "homepage": "https://expose.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "festnetz-check",
+    "desc": "Official internet speed test from the German Bundesnetzagentur",
+    "homepage": "https://www.breitbandmessung.de/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "figcraft",
+    "desc": "Interface design and prototyping tool",
+    "homepage": "https://getartcraft.com/apps/figcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "filmcraft",
+    "desc": "Video editor",
+    "homepage": "https://getartcraft.com/apps/filmcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "fl-studio",
+    "desc": "Digital audio production application",
+    "homepage": "https://www.image-line.com/fl-studio/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "fleet-desktop",
+    "desc": "Self-service portal for devices managed by Fleet",
+    "homepage": "https://fleetdm.com/guides/fleet-desktop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "floodtide",
+    "desc": "Find and install updates for installed applications",
+    "homepage": "https://bhopstudio.com/floodtide",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "fluxer",
+    "desc": "Chat for friends, groups, and communities with text, voice, and video",
+    "homepage": "https://fluxer.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-agrave-pro",
+    "desc": "Handwritten typeface with variable weight",
+    "homepage": "https://fonts.google.com/specimen/Agrave+Pro",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-cal-sans-text-ui",
+    "desc": "Sans serif variant of Cal Sans for interface text",
+    "homepage": "https://github.com/calcom/sans",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-chunkfive",
+    "desc": "Heavy slab serif display typeface inspired by wood type",
+    "homepage": "https://www.theleagueofmoveabletype.com/chunk",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-dinish",
+    "desc": "Sans serif typeface based on DIN lettering",
+    "homepage": "https://github.com/playbeing/dinish",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-firjar",
+    "desc": "Sans serif typeface for Arabic and Latin",
+    "homepage": "https://fonts.google.com/specimen/Firjar",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-geist-serif",
+    "desc": "Serif companion to Vercel’s Geist type family",
+    "homepage": "https://vercel.com/font",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-ioskeley-mono-term-nerd-font",
+    "desc": "Iosevka-based terminal typeface with Nerd Fonts icons",
+    "homepage": "https://github.com/ahatem/IoskeleyMono",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-lexica-ultralegible",
+    "desc": "Typeface derived from Atkinson Hyperlegible with additional weights",
+    "homepage": "https://jacobxperez.github.io/lexica-ultralegible/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-libron",
+    "desc": "Text typeface adapted for reading on e-book readers",
+    "homepage": "https://nicoverbruggen.be/fonts",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-lucide",
+    "desc": "Lucide icons as a TrueType font",
+    "homepage": "https://lucide.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-madhuban",
+    "desc": "Variable-weight typeface for Devanagari and Latin",
+    "homepage": "https://github.com/magictype/Madhuban",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-mengshen-handwritten",
+    "desc": "Handwriting-style Chinese font with pinyin pronunciation guides",
+    "homepage": "https://github.com/MaruTama/Mengshen-pinyin-font",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-nordwand-mono",
+    "desc": "Compact monospaced neo-grotesque for source code",
+    "homepage": "https://github.com/tywr/Nordwand-Mono/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction",
+    "desc": "Serif text face based on the typography of US court documents",
+    "homepage": "https://fonts.google.com/specimen/Redaction",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction-10",
+    "desc": "Court-document serif with level 10 pixelation",
+    "homepage": "https://fonts.google.com/specimen/Redaction+10",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction-100",
+    "desc": "Court-document serif with level 100 pixelation",
+    "homepage": "https://fonts.google.com/specimen/Redaction+100",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction-20",
+    "desc": "Court-document serif with level 20 pixelation",
+    "homepage": "https://fonts.google.com/specimen/Redaction+20",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction-35",
+    "desc": "Court-document serif with level 35 pixelation",
+    "homepage": "https://fonts.google.com/specimen/Redaction+35",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction-50",
+    "desc": "Court-document serif with level 50 pixelation",
+    "homepage": "https://fonts.google.com/specimen/Redaction+50",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "font-redaction-70",
+    "desc": "Court-document serif with level 70 pixelation",
+    "homepage": "https://fonts.google.com/specimen/Redaction+70",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "fore-studio-vitals",
+    "desc": "System monitor with per-app metrics and history",
+    "homepage": "https://vitalsmac.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "forel",
+    "desc": "Rule-based file automation",
+    "homepage": "https://forel-app.github.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "freellmapi",
+    "desc": "Local OpenAI-compatible LLM router",
+    "homepage": "https://freellmapi.co/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "ftop",
+    "desc": "System monitor tool",
+    "homepage": "https://github.com/Nongfsq/ftop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "gallery-remote",
+    "desc": "Present photo slideshows on devices over a local network",
+    "homepage": "https://www.ntwind.com/remote/gallery.html",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "genoffice",
+    "desc": "Open-source AI office suite",
+    "homepage": "https://genoffice.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "gloom",
+    "desc": "Finance terminal",
+    "homepage": "https://gloom.sh/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "greycard",
+    "desc": "Raw photo editor",
+    "homepage": "https://greycard.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "gridcraft",
+    "desc": "Spreadsheet editor",
+    "homepage": "https://github.com/storytold/gridcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "hagimimonitordirect",
+    "desc": "Menu bar monitor for system performance and hardware",
+    "homepage": "https://acerola-1.github.io/hagimi-monitor/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "herdr-app",
+    "desc": "Desktop app for terminals and coding agents",
+    "homepage": "https://herdr.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "holst",
+    "desc": "Online whiteboard for team collaboration",
+    "homepage": "https://holst.so/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "hora-calendar",
+    "desc": "Google Calendar client",
+    "homepage": "https://horacal.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "hotkeyclash",
+    "desc": "Keyboard shortcut conflict detector",
+    "homepage": "https://hotkeyclash.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "hyperframes",
+    "desc": "Video editor for HTML-based compositions",
+    "homepage": "https://hyperframes.heygen.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "hyprmac",
+    "desc": "Tiling window manager",
+    "homepage": "https://hyprmac.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "ideashell",
+    "desc": "AI partner for notes, voice, and to-dos",
+    "homepage": "https://ideashell.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "ideashell-cn",
+    "desc": "AI partner for notes, voice, and to-dos (China edition)",
+    "homepage": "https://ideashell.cn/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "image-optimizer",
+    "desc": "Tool to optimise images and vector graphics",
+    "homepage": "https://github.com/antonreshetov/image-optimizer",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "insta360-wave-controller",
+    "desc": "Controller for Insta360 Wave devices",
+    "homepage": "https://www.insta360.com/download/insta360-wave",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "irbis-zen",
+    "desc": "System-wide ad-blocker and privacy guard",
+    "homepage": "https://irbis.sh/zen/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "jellybox",
+    "desc": "Music player for Jellyfin, Navidrome and Emby servers",
+    "homepage": "https://jellybox.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "junie",
+    "desc": "AI coding agent by JetBrains",
+    "homepage": "https://junie.jetbrains.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "kero",
+    "desc": "Terminal app optimised for agents",
+    "homepage": "https://kero.sh/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "keyboop",
+    "desc": "Keyboard layout switcher with local voice dictation",
+    "homepage": "https://keyboop.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "keyecho",
+    "desc": "Mechanical keyboard sounds for every keystroke",
+    "homepage": "https://keyecho.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "kiwidesk",
+    "desc": "Tiling window manager",
+    "homepage": "https://kiwidesk.kiwicanopy.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "kugelblitz",
+    "desc": "3D globe and atlas for exploring geodata",
+    "homepage": "https://apps.metaebene.me/en/kugelblitz",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "ladybird",
+    "desc": "Web browser",
+    "homepage": "https://ladybird.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "lap",
+    "desc": "Local-first photo manager",
+    "homepage": "https://julyx10.github.io/lap/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "lattice",
+    "desc": "LaTeX editor",
+    "homepage": "https://leo1oel.github.io/lattice/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "layout-department",
+    "desc": "Imposition software for laying out books, zines and booklets from PDFs",
+    "homepage": "https://layoutdepartment.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "lightcraft",
+    "desc": "Photo library manager and raw image developer",
+    "homepage": "https://getartcraft.com/apps/lightcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "lingon-pro",
+    "desc": "Automator software to start apps, run scripts or commands and more",
+    "homepage": "https://www.peterborgapps.com/lingon/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "littlebird",
+    "desc": "AI assistant that captures meetings and work context",
+    "homepage": "https://littlebird.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "localsr",
+    "desc": "Offline image and video upscaler",
+    "homepage": "https://localsr.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "lody",
+    "desc": "Share coding agent sessions across desktop and mobile",
+    "homepage": "https://lody.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "lumo",
+    "desc": "AI assistant",
+    "homepage": "https://proton.me/lumo",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "macdirstat",
+    "desc": "Disk space analyser",
+    "homepage": "https://github.com/phalladar/MacDirStat",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "mactoy",
+    "desc": "Ventoy installer and disk image flasher",
+    "homepage": "https://github.com/cashcon57/mactoy",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "magpie",
+    "desc": "Model gateway for AI coding agents",
+    "homepage": "https://usemagpie.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "manus-cue",
+    "desc": "Personal AI agents with their own identities",
+    "homepage": "https://cue.im/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "materialcraft",
+    "desc": "Node-based procedural material designer",
+    "homepage": "https://getartcraft.com/apps/materialcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "max-messages",
+    "desc": "Archive and browse conversations from the Messages app",
+    "homepage": "https://www.mothsoftware.com/content/content/maxmessages.php",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "mcplinker",
+    "desc": "Manage and sync MCP server configurations across AI clients",
+    "homepage": "https://github.com/milisp/mcp-linker",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "meta-vr-developer-hub",
+    "desc": "VR development tool",
+    "homepage": "https://developer.oculus.com/meta-quest-developer-hub/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "microsoft-copilot",
+    "desc": "AI assistant",
+    "homepage": "https://www.microsoft.com/en-us/copilot/download-copilot-app",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "mistral-vibe-app",
+    "desc": "AI chat and coding agent",
+    "homepage": "https://mistral.ai/products/vibe/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "multidock",
+    "desc": "Extra panels for apps, files and folders",
+    "homepage": "https://noteifyapp.com/multidock/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "napari",
+    "desc": "Multi-dimensional image viewer for Python",
+    "homepage": "https://napari.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nebius",
+    "desc": "Command-line interface for Nebius",
+    "homepage": "https://docs.nebius.com/cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nextcloud-office",
+    "desc": "Desktop editors for documents, spreadsheets and presentations",
+    "homepage": "https://nextcloud.com/office/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nextdns-app",
+    "desc": "Encrypted DNS client with ad and tracker blocking",
+    "homepage": "https://nextdns.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nextpad++",
+    "desc": "Unofficial native port of Notepad++",
+    "homepage": "https://nextpad.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nod",
+    "desc": "Personal AI agent",
+    "homepage": "https://nod.n8n.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nodeterm",
+    "desc": "Node-based terminal manager for terminals and coding agents on a canvas",
+    "homepage": "https://nodeterm.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "notational-velocity",
+    "desc": "Store and retrieve notes",
+    "homepage": "https://notational.net/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "notomo",
+    "desc": "Markdown shortcuts, quick actions and AI for Apple Notes",
+    "homepage": "https://notomo.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "nvalt",
+    "desc": "Note taking app, fork of Notational Velocity",
+    "homepage": "https://brettterpstra.com/projects/nvalt/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "obelisk",
+    "desc": "Game launcher for Steam, Epic Games and GOG libraries",
+    "homepage": "https://github.com/Zagrios/Obelisk",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "octo-browser",
+    "desc": "Anti-detect browser for managing multiple profiles",
+    "homepage": "https://octobrowser.net/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "oleafly",
+    "desc": "LaTeX, Typst and Markdown editor for research writing",
+    "homepage": "https://oleafly.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "omniwm@canary",
+    "desc": "Tiling window manager",
+    "homepage": "https://omniwm.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "open-screen-sharing",
+    "desc": "Remote desktop client for VNC and RDP",
+    "homepage": "https://github.com/nekohasekai/open-screen-sharing",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "opencodex",
+    "desc": "Proxy that connects AI coding agents to other LLM providers",
+    "homepage": "https://opencodex.me/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "opendisplay-receiver",
+    "desc": "Receiver that turns a computer into a second display for OpenDisplay",
+    "homepage": "https://opendisplay.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "openframe-console",
+    "desc": "Desktop client for IT management notifications and sessions",
+    "homepage": "https://openframe.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "openscreen",
+    "desc": "Screen recorder and demo video editor",
+    "homepage": "https://getopenscreen.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "pake-app",
+    "desc": "Turn websites into desktop apps without a toolchain",
+    "homepage": "https://pake.run/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "paradev",
+    "desc": "Workspace for running coding agents in parallel",
+    "homepage": "https://paradev.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "parallels@26",
+    "desc": "Desktop virtualization software",
+    "homepage": "https://www.parallels.com/products/desktop/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "passenger-ide",
+    "desc": "IDE for C# and .NET",
+    "homepage": "https://passenger-ide.net/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "pdfcraft",
+    "desc": "PDF editor",
+    "homepage": "https://getartcraft.com/apps/pdfcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "peel",
+    "desc": "App uninstaller and disk space cleaner",
+    "homepage": "https://peel.tuguidragos.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "pen",
+    "desc": "Agentic design canvas",
+    "homepage": "https://pen.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "petal",
+    "desc": "Multi-window screen sharing where each shared window becomes a native window",
+    "homepage": "https://petal.live/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "photocraft",
+    "desc": "Image editor",
+    "homepage": "https://getartcraft.com/apps/photocraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "phtv",
+    "desc": "Vietnamese input method",
+    "homepage": "https://phamhungtien.com/PHTV/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "picsart-ai-playground",
+    "desc": "Workspace for AI image, video and audio creation",
+    "homepage": "https://picsart.com/ai-playground/desktop/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "plezy",
+    "desc": "Client for Plex, Jellyfin and Emby media servers",
+    "homepage": "https://plezy.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "portkiller",
+    "desc": "Monitor listening ports and kill their processes",
+    "homepage": "https://github.com/productdevbook/port-killer",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "prusaslicer@preview",
+    "desc": "G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)",
+    "homepage": "https://www.prusa3d.com/slic3r-prusa-edition/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "pulse",
+    "desc": "System activity monitor for CPU, memory, GPU, disk and network",
+    "homepage": "https://pulse.egoist.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "purge",
+    "desc": "Clears caches and junk files by moving them to the Trash",
+    "homepage": "https://purgemac.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "qoder",
+    "desc": "Agentic coding platform",
+    "homepage": "https://qoder.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "read-ai",
+    "desc": "Meeting recorder, transcriber and summariser",
+    "homepage": "https://www.read.ai/desktop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "realtek-rtl815x-ethernet",
+    "desc": "DriverKit driver for Realtek USB Ethernet adapters",
+    "homepage": "https://www.realtek.com/Download/List?cate_id=585",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "receipts-space",
+    "desc": "Organise receipts, invoices and other documents",
+    "homepage": "https://receipts-space.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "rencal",
+    "desc": "Desktop calendar",
+    "homepage": "https://rencal.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "rew",
+    "desc": "Record, visualise and measure audio",
+    "homepage": "https://www.roomeqwizard.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "rowel",
+    "desc": "Offline-first password manager",
+    "homepage": "https://rowel.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "ruffle",
+    "desc": "Flash Player emulator",
+    "homepage": "https://ruffle.rs/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "rustgis",
+    "desc": "GIS platform",
+    "homepage": "https://rustgis.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sable",
+    "desc": "Client for the Matrix chat network",
+    "homepage": "https://sable.moe/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sacnview",
+    "desc": "Tool for monitoring and sending the Streaming ACN lighting control protocol",
+    "homepage": "https://sacnview.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sandisk",
+    "desc": "Managing SanDisk external drives",
+    "homepage": "https://www.sandisk.com/topics/accessories/sandisk-app-for-backups",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sanductor",
+    "desc": "Native workspace for sandboxed coding agents",
+    "homepage": "https://mikemcquaid.com/sanductor/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "screendrop",
+    "desc": "Screenshot and screen recording tool",
+    "homepage": "https://github.com/fayazara/Screendrop",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "screenshot-remote",
+    "desc": "Capture screenshots on remote computers over a local network",
+    "homepage": "https://www.ntwind.com/remote/screenshot.html",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sdrmm-app",
+    "desc": "Modular, client-server software-defined radio",
+    "homepage": "https://github.com/Newspicel/sdrmm",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "search-browser",
+    "desc": "WebKit-based web browser",
+    "homepage": "https://officecommun.com/search",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "setshot",
+    "desc": "Snapshot and diff system settings changes",
+    "homepage": "https://tidbits.com/setshot/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "shellrs",
+    "desc": "SSH and SFTP client",
+    "homepage": "https://shellrs.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sidebarfavorites-manager",
+    "desc": "Finder sidebar icon customiser",
+    "homepage": "https://github.com/ivg-design/SidebarFavorites",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "smartgit@preview",
+    "desc": "Git client",
+    "homepage": "https://www.smartgit.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "solidcraft",
+    "desc": "Parametric 3D CAD modeller",
+    "homepage": "https://solidcraft.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "solidtime",
+    "desc": "Open-source time tracker",
+    "homepage": "https://www.solidtime.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sononym",
+    "desc": "AI-powered sample browser for exploring audio samples",
+    "homepage": "https://www.sononym.net/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sound-studio",
+    "desc": "Audio recorder and editor",
+    "homepage": "https://www.felttip.com/ss/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "soundcraft",
+    "desc": "Digital audio workstation",
+    "homepage": "https://github.com/storytold/soundcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "spencer",
+    "desc": "Window and workspace layout manager across Spaces and displays",
+    "homepage": "https://macspencer.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "spotify-soloist",
+    "desc": "Headless Spotify client",
+    "homepage": "https://developer.spotify.com/documentation/soloist",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "sprites",
+    "desc": "Command-line interface for Fly.io Sprites",
+    "homepage": "https://sprites.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "stablebar",
+    "desc": "Configurable menu bar",
+    "homepage": "https://stablebar.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "stashcat",
+    "desc": "Secure messenger for organisations",
+    "homepage": "https://stashcat.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "status-trio",
+    "desc": "Menu bar and Dock monitor for Wi-Fi, battery, and volume",
+    "homepage": "https://github.com/lingyired/status-trio",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "superhuman-docs",
+    "desc": "Desktop client for team documents",
+    "homepage": "https://superhuman.com/docs",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "supertab",
+    "desc": "Switcher panel for apps, windows, clipboard history and files",
+    "homepage": "https://noteifyapp.com/supertab/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "swi-prolog-app",
+    "desc": "ISO/Edinburgh-style Prolog interpreter",
+    "homepage": "https://www.swi-prolog.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "swiftcord",
+    "desc": "Native Discord client",
+    "homepage": "https://swiftcord.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "switchbar",
+    "desc": "Browser and email client picker",
+    "homepage": "https://switchbar.com/en",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "t3-code-cli",
+    "desc": "Server and command-line interface for T3 Code",
+    "homepage": "https://t3.codes/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tab-finder",
+    "desc": "Searchable list of open browser tabs",
+    "homepage": "https://noteifyapp.com/tab-finder/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tabletist",
+    "desc": "Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files",
+    "homepage": "https://igor.works/tabletist/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tactile",
+    "desc": "System-wide haptic feedback for Force Touch trackpads",
+    "homepage": "https://tactile.masn.studio/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tamery",
+    "desc": "AI-powered database client",
+    "homepage": "https://tamery.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "taperlabs-shadow",
+    "desc": "AI meeting notetaker",
+    "homepage": "https://www.shadow.do/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "task-manager-tmog",
+    "desc": "System monitor that identifies resource-heavy processes",
+    "homepage": "https://tmog.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "teamwork-graph-cli",
+    "desc": "Command-line interface for Atlassian Teamwork Graph",
+    "homepage": "https://developer.atlassian.com/cloud/twg-cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tendedero",
+    "desc": "Screenshot and screen recording manager",
+    "homepage": "https://tendedero.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "texpile",
+    "desc": "Desktop editor for LaTeX, Typst, and Markdown",
+    "homepage": "https://texpile.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "texturecraft",
+    "desc": "3D texture painting tool",
+    "homepage": "https://github.com/storytold/texturecraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "textus",
+    "desc": "Writing environment for Markdown with AI writing tools",
+    "homepage": "https://textus.md/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "thinkrail",
+    "desc": "Agentic development environment",
+    "homepage": "https://thinkrail.ai/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "threat-dragon",
+    "desc": "Threat modeling tool",
+    "homepage": "https://owasp.org/projects/threat-dragon",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "time-messenger",
+    "desc": "Corporate messenger",
+    "homepage": "https://time-messenger.ru/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tine",
+    "desc": "Outliner for Markdown and Org notes",
+    "homepage": "https://tine.page/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tinycast",
+    "desc": "Application launcher and productivity tool",
+    "homepage": "https://tinycast.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tinycast@beta",
+    "desc": "Application launcher and productivity tool",
+    "homepage": "https://tinycast.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tldv",
+    "desc": "AI meeting recorder and note taker",
+    "homepage": "https://tldv.io/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tnas-pc",
+    "desc": "Desktop client for TerraMaster TNAS network storage devices",
+    "homepage": "https://help.terra-master.com/docs/TOS7/application/tnas-pc",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tracexy",
+    "desc": "Inspect network sessions, protocols, processes, and packet evidence",
+    "homepage": "https://rockxy.io/tracexy",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tree-outliner",
+    "desc": "Text outliner",
+    "homepage": "https://noteifyapp.com/tree-outliner/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "tutti",
+    "desc": "Workspace for connecting and coordinating AI agents",
+    "homepage": "https://tutti.sh/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "upload-remote",
+    "desc": "Transfer files between devices over a local network",
+    "homepage": "https://www.ntwind.com/remote/upload.html",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "vectorcraft",
+    "desc": "Vector editor",
+    "homepage": "https://getartcraft.com/apps/vectorcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "velaterm",
+    "desc": "Terminal multiplexer and agentic development environment for AI coding agents",
+    "homepage": "https://velaterm.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "vercel",
+    "desc": "Command-line interface for Vercel",
+    "homepage": "https://vercel.com/docs/cli",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "vernier-instrumental-analysis",
+    "desc": "Instrument data acquisition tool",
+    "homepage": "https://www.vernier.com/product/instrumental-analysis/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "vocevista-basic",
+    "desc": "Real-time voice spectrum analyzer and audio editor",
+    "homepage": "https://www.sygyt.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "vocevista-pro",
+    "desc": "High-resolution voice spectrum and vibrato analyzer",
+    "homepage": "https://www.vocevista.com/en/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "volumehud",
+    "desc": "Bring back the pre-Tahoe volume and brightness HUDs",
+    "homepage": "https://github.com/dannystewart/volumeHUD",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "wallpapermachine",
+    "desc": "Player for Wallpaper Engine live wallpapers",
+    "homepage": "https://www.wallpapermachine.app/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "wblock",
+    "desc": "Ad blocker for Safari",
+    "homepage": "https://skula.me/project/wblock/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "weftcut",
+    "desc": "Video editor controlled from MCP clients",
+    "homepage": "https://weftcut.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "wheelwizard",
+    "desc": "Mod manager for Mario Kart Wii and Retro Rewind",
+    "homepage": "https://github.com/TeamWheelWizard/WheelWizard",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "wiso-steuer-2027",
+    "desc": "Tax declaration for the fiscal year 2026",
+    "homepage": "https://www.buhl.de/download/wiso-steuer-2027/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "wordcraft",
+    "desc": "Word processor",
+    "homepage": "https://github.com/storytold/wordcraft",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "writer",
+    "desc": "Local-first Markdown editor",
+    "homepage": "https://writer.computer/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "xcasca",
+    "desc": "SSH terminal and SFTP file transfer client",
+    "homepage": "https://www.xcasca.com/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "yandex-document",
+    "desc": "Document and spreadsheet editor",
+    "homepage": "https://360.yandex.ru/documents/desktop/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "zeal",
+    "desc": "Offline documentation browser",
+    "homepage": "https://zealdocs.org/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "zed-delta",
+    "desc": "Multiplayer environment for coding with agents",
+    "homepage": "https://delta.dev/",
+    "backfill": true
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "cask",
+    "name": "zephium",
+    "desc": "WebKit-based browser with built-in AI tools",
+    "homepage": "https://zephium.app/",
+    "backfill": true
   }
 ]

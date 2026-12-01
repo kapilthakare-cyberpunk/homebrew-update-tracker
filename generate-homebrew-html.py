@@ -19,13 +19,20 @@ def generate_html(data_file: str, output_file: str) -> None:
     dates = sorted({e.get("date", "") for e in entries}, reverse=True)
     rows_html = ""
     for entry in entries:
-        values = {key: html_escape(entry.get(key, "")) for key in ("date", "name", "desc", "use_case")}
-        rows_html += f''' <tr data-date="{values["date"]}">
+        values = {key: html_escape(entry.get(key, "")) for key in ("date", "name", "desc", "use_case", "kind", "homepage")}
+        kind = entry.get("kind", "")
+        label = {"formula": "CLI / formula", "cask": "App / cask"}.get(kind, "")
+        page = f"https://formulae.brew.sh/{kind}/{values['name']}" if kind else ""
+        name = f'<a href="{page}" target="_blank" rel="noopener">{values["name"]}</a>' if page else values["name"]
+        home = f' <a class="home" href="{values["homepage"]}" target="_blank" rel="noopener">site</a>' if values["homepage"].startswith("http") else ""
+        use = f'<div class="use">{values["use_case"]}</div>' if values["use_case"] else ""
+        date_cell = values["date"] + (' <span class="badge">backfill</span>' if entry.get("backfill") else "")
+        rows_html += f''' <tr data-date="{values["date"]}" data-kind="{kind}">
   <td class="col-sn">{entry["sn"]}</td>
-  <td class="col-date">{values["date"]}</td>
-  <td class="col-name">{values["name"]}</td>
-  <td class="col-desc">{values["desc"]}</td>
-  <td class="col-use">{values["use_case"]}</td>
+  <td class="col-date">{date_cell}</td>
+  <td class="col-kind">{label}</td>
+  <td class="col-name">{name}{home}</td>
+  <td class="col-desc">{values["desc"]}{use}</td>
  </tr>\n'''
     date_options = "".join(f' <option value="{html_escape(d)}">{html_escape(d)}</option>\n' for d in dates)
     content = f'''<!doctype html>
@@ -44,15 +51,16 @@ h1 {{ margin:0 0 8px; }} .subtitle,.status {{ color:var(--muted); }}
 input,select {{ font:inherit; padding:10px 14px; border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--text); }}
 input {{ flex:1; min-width:220px; }} .table-container {{ overflow:auto; background:var(--card); border:1px solid var(--border); border-radius:12px; }}
 table {{ width:100%; border-collapse:collapse; text-align:left; }} th,td {{ padding:16px 20px; border-bottom:1px solid var(--border); vertical-align:top; }} th {{ color:var(--muted); font-size:13px; text-transform:uppercase; }} tr.hidden {{ display:none; }} .col-sn {{ width:50px;color:var(--muted); }} .col-date {{ white-space:nowrap;color:var(--muted); }} .col-name {{ font-weight:600;color:var(--accent); }}
+.badge {{ font-size:11px; color:var(--muted); border:1px solid var(--border); border-radius:6px; padding:1px 6px; }} .use,.home,.col-kind {{ color:var(--muted); font-size:13px; }} .col-name a {{ color:inherit; text-decoration:none; }} .col-name a:hover {{ text-decoration:underline; }} .home {{ margin-left:8px; }} .use {{ margin-top:6px; }}
 .empty-state {{ padding:60px 20px; text-align:center; color:var(--muted); }}
 </style>
 </head>
 <body><main class="container">
 <h1>New Homebrew Packages</h1>
-<p class="subtitle">A daily log of new tools and apps discovered through <code>brew update</code>.</p>
+<p class="subtitle">A daily log of new tools and apps added to Homebrew, found by diffing the full catalog each day.</p>
 <p class="status">Last updated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} local time; {len(entries)} entries tracked.</p>
 <div class="controls"><input id="searchInput" type="search" placeholder="Search software, descriptions, or use cases"><select id="dateFilter"><option value="all">All dates</option>{date_options}</select></div>
-<div class="table-container">{("<table><thead><tr><th>No.</th><th>Date</th><th>Software</th><th>Description</th><th>Typical use case</th></tr></thead><tbody id=\"tableBody\">" + rows_html + "</tbody></table>") if entries else '<div class="empty-state"><p>No updates recorded yet.</p><p>The first Homebrew update will populate this table.</p></div>'}</div>
+<div class="table-container">{("<table><thead><tr><th>No.</th><th>Date</th><th>Type</th><th>Software</th><th>Description</th></tr></thead><tbody id=\"tableBody\">" + rows_html + "</tbody></table>") if entries else '<div class="empty-state"><p>No updates recorded yet.</p><p>The first Homebrew update will populate this table.</p></div>'}</div>
 </main><script>
 const search=document.getElementById('searchInput'), date=document.getElementById('dateFilter');
 function filter() {{ const q=search.value.toLowerCase(), d=date.value; document.querySelectorAll('#tableBody tr').forEach(row => row.classList.toggle('hidden', !row.textContent.toLowerCase().includes(q) || (d !== 'all' && row.dataset.date !== d))); }}
