@@ -3356,5 +3356,432 @@
     "desc": "WebKit-based browser with built-in AI tools",
     "homepage": "https://zephium.app/",
     "backfill": true
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "formula",
+    "name": "mitos",
+    "desc": "Fast and minimal text editor",
+    "homepage": "https://mitos.computer"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "formula",
+    "name": "plumesign",
+    "desc": "Code signing and Mach-O inspection tool for iOS apps",
+    "homepage": "https://github.com/claration/impactor"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "formula",
+    "name": "trinity",
+    "desc": "RNA-Seq de novo transcriptome assembler",
+    "homepage": "https://github.com/trinityrnaseq/trinityrnaseq/wiki"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "asyar",
+    "desc": "Extensible launcher and productivity toolbox",
+    "homepage": "https://asyar.org/"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "craft-anything",
+    "desc": "Reverse-engineering and app rebuilding tool",
+    "homepage": "https://getartcraft.com/apps/craft-anything"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "grok-build-app",
+    "desc": "Write, edit, and chat about your code with AI",
+    "homepage": "https://www.cursor.com/"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "motty",
+    "desc": "SSH and SFTP client",
+    "homepage": "https://motty.page/"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "pruneo",
+    "desc": "Disk cleaner that quarantines files before deleting them",
+    "homepage": "https://pruneo.app/"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "sozoro",
+    "desc": "Remote client for Codex and Claude coding agents",
+    "homepage": "https://sozoro.k9i.app/"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "tinyhand",
+    "desc": "Hand on a stick for pointing at things on the screen",
+    "homepage": "https://tinyhand.app/"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "cask",
+    "name": "wordpress-studio",
+    "desc": "WordPress local development environment",
+    "homepage": "https://wordpress.studio/"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "formula",
+    "name": "maas-client",
+    "desc": "Command-line client for Canonical MAAS",
+    "homepage": "https://canonical.com/maas"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "formula",
+    "name": "songrec",
+    "desc": "Open-source, cross-platform Shazam client with a GUI",
+    "homepage": "https://songrec.fossplant.re/"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "cask",
+    "name": "network-share-mounter",
+    "desc": "Automatically mounts SMB, AFP, and WebDAV network shares",
+    "homepage": "https://www.nsm.faumac.rrze.de/"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "cask",
+    "name": "rex-app",
+    "desc": "Terminal multiplexer with persistent sessions",
+    "homepage": "https://www.superlogical.com/rex"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "cloudroom",
+    "desc": "Cloud sandboxes for coding agents",
+    "homepage": "https://www.cloudroom.dev/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "fluxdown",
+    "desc": "Multi-protocol download manager",
+    "homepage": "https://fluxdown.com/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "netbird-app",
+    "desc": "Client for WireGuard-based overlay networks",
+    "homepage": "https://netbird.io/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "numara",
+    "desc": "Notepad calculator",
+    "homepage": "https://numara.io/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "oxideterm",
+    "desc": "SSH client and terminal emulator",
+    "homepage": "https://oxideterm.app/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "quiet-md",
+    "desc": "Markdown editor",
+    "homepage": "https://quiet.md/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "rex-app@snapshot",
+    "desc": "Terminal multiplexer with persistent sessions",
+    "homepage": "https://www.superlogical.com/rex"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "scape",
+    "desc": "Email client with an AI assistant",
+    "homepage": "https://scape.app/"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "cask",
+    "name": "snowflake-odbc",
+    "desc": "ODBC driver for connecting to Snowflake",
+    "homepage": "https://docs.snowflake.com/en/developer-guide/odbc/odbc"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "formula",
+    "name": "arti",
+    "desc": "Implementation of Tor in Rust",
+    "homepage": "https://gitlab.torproject.org/tpo/core/arti"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "formula",
+    "name": "kafkactl-gcp-plugin",
+    "desc": "GCP Plugin for kafkactl",
+    "homepage": "https://deviceinsight.github.io/kafkactl/"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "formula",
+    "name": "kuna",
+    "desc": "Agent-first decompiler for analyzing native binaries",
+    "homepage": "https://github.com/Noelo-Lab/kuna"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "formula",
+    "name": "pydantic-ai-pax",
+    "desc": "Capability-aware terminal client for Pydantic AI agents",
+    "homepage": "https://pydantic.dev/docs/ai/pax/"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "cask",
+    "name": "cra",
+    "desc": "Chromium-based web browser",
+    "homepage": "https://crabrowser.app/"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "cask",
+    "name": "kiri",
+    "desc": "Container runtime that runs Docker images in a Linux VM",
+    "homepage": "https://runkiri.com/"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "cask",
+    "name": "winc",
+    "desc": "Code editor",
+    "homepage": "https://winc.si/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "alloydb-auth-proxy",
+    "desc": "Utility for connecting securely to your AlloyDB instances",
+    "homepage": "https://github.com/GoogleCloudPlatform/alloydb-auth-proxy"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "claude-carbon",
+    "desc": "Estimate the carbon footprint of Claude Code sessions",
+    "homepage": "https://github.com/gwittebolle/claude-carbon"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "dnsweaver",
+    "desc": "Automatic DNS records for containers, VMs and clusters",
+    "homepage": "https://maxfield-allison.github.io/dnsweaver/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "glab-tui",
+    "desc": "Terminal user interface for GitLab and GitHub",
+    "homepage": "https://github.com/rcieri/glab-tui"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "libcangjie",
+    "desc": "Library implementing the Cangjie input method",
+    "homepage": "https://cangjie.pages.freedesktop.org/projects/libcangjie/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "revdiff",
+    "desc": "TUI for reviewing diffs, files, and documents with inline annotations",
+    "homepage": "https://revdiff.com"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "serde-generate",
+    "desc": "Tool to generate (de)serialization code in multiple languages",
+    "homepage": "https://github.com/serde-tools/serde-reflection"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "formula",
+    "name": "xnec2c",
+    "desc": "Multi-threaded EM tool based on NEC2 to model antenna radiation patterns",
+    "homepage": "https://www.xnec2c.org/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "casement-home",
+    "desc": "Remote desktop server for Casement clients",
+    "homepage": "https://casement.win/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "cycliqplus",
+    "desc": "Manage and export footage from Cycliq bike cameras",
+    "homepage": "https://cycliq.com/pages/cycliqplus-desktop"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "floe",
+    "desc": "Application launcher and command palette",
+    "homepage": "https://www.getthaw.app/floe"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "foqos",
+    "desc": "Website blocker synced with the Foqos iPhone app",
+    "homepage": "https://www.foqos.app/mac.html"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "jayjay",
+    "desc": "Native GUI for Jujutsu version control",
+    "homepage": "https://jayjay.hewig.dev/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "khua",
+    "desc": "Video player",
+    "homepage": "https://khua.app/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "little-snitch@6",
+    "desc": "Host-based application firewall",
+    "homepage": "https://www.obdev.at/products/littlesnitch/index.html"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "mailx",
+    "desc": "Email client",
+    "homepage": "https://mailxapp.com/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "openworker",
+    "desc": "AI assistant for research, writing and code review",
+    "homepage": "https://openworker.com/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "paperback",
+    "desc": "Accessible ebook and document reader",
+    "homepage": "https://paperback.dev/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "programmabletooltip",
+    "desc": "Tooltip with user-defined actions for text selected in any app",
+    "homepage": "https://programmabletooltip.com/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "qoder-cn",
+    "desc": "Agentic coding platform (China edition)",
+    "homepage": "https://qoder.cn/"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "cask",
+    "name": "yosei",
+    "desc": "Remote desktop server",
+    "homepage": "https://yosei.app/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "formula",
+    "name": "leaker",
+    "desc": "Passive leak enumeration tool",
+    "homepage": "https://github.com/vflame6/leaker"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "capy",
+    "desc": "Desktop app for coding agents",
+    "homepage": "https://capy.ai/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "cmdr",
+    "desc": "Two-pane file manager",
+    "homepage": "https://getcmdr.com/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "etcher",
+    "desc": "Tool to flash OS images to SD cards & USB drives",
+    "homepage": "https://balena.io/etcher"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "ohmyshot",
+    "desc": "Screen capture and recording tool",
+    "homepage": "https://www.ohmyshot.org/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "osmates",
+    "desc": "Virtual machine manager that AI agents can control",
+    "homepage": "https://osmates.com/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "snowhush",
+    "desc": "Animated weather effects on the desktop",
+    "homepage": "https://snowhush.app/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "yogurt",
+    "desc": "Meeting recorder, transcriber and note taker",
+    "homepage": "https://yogurt.so/"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "cask",
+    "name": "yuzeguitarist-deck",
+    "desc": "Clipboard manager",
+    "homepage": "https://deckclip.app/"
   }
 ]
