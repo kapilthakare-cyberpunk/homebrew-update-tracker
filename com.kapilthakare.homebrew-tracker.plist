@@ -4,8 +4,12 @@
 <dict>
   <key>Label</key><string>com.kapilthakare.homebrew-tracker</string>
   <key>ProgramArguments</key>
-  <array><string>/opt/homebrew/bin/python3</string><string>/Users/kapilthakare/Projects/homebrew-update-tracker/track_new.py</string></array>
-  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+  <array><string>/bin/bash</string><string>/Users/kapilthakare/scripts/homebrew_tracker_run.sh</string></array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>15</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
   <key>StandardOutPath</key><string>/Users/kapilthakare/Library/Logs/homebrew-tracker.log</string>
   <key>StandardErrorPath</key><string>/Users/kapilthakare/Library/Logs/homebrew-tracker.log</string>
 </dict>
