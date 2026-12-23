@@ -49,8 +49,8 @@ body {{ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; back
 h1 {{ margin:0 0 8px; }} .subtitle,.status {{ color:var(--muted); }}
 .controls {{ display:flex; gap:12px; margin:24px 0 20px; flex-wrap:wrap; }}
 input,select {{ font:inherit; padding:10px 14px; border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--text); }}
-input {{ flex:1; min-width:220px; }} .table-container {{ overflow:auto; background:var(--card); border:1px solid var(--border); border-radius:12px; }}
-table {{ width:100%; border-collapse:collapse; text-align:left; }} th,td {{ padding:16px 20px; border-bottom:1px solid var(--border); vertical-align:top; }} th {{ color:var(--muted); font-size:13px; text-transform:uppercase; }} tr.hidden {{ display:none; }} .col-sn {{ width:50px;color:var(--muted); }} .col-date {{ white-space:nowrap;color:var(--muted); }} .col-name {{ font-weight:600;color:var(--accent); }}
+input {{ flex:1; min-width:220px; }} .table-container {{ overflow:auto; background:var(--card); border:1px solid var(--border); border-radius:12px; max-height:80vh; }}
+table {{ width:100%; border-collapse:collapse; text-align:left; }} th,td {{ padding:16px 20px; border-bottom:1px solid var(--border); vertical-align:top; }} th {{ color:var(--muted); font-size:13px; text-transform:uppercase; position:sticky; top:0; z-index:1; background:var(--card); box-shadow:0 1px 0 var(--border); cursor:pointer; user-select:none; white-space:nowrap; }} th:hover {{ color:var(--text); }} th.asc::after {{ content:' \\25B2'; }} th.desc::after {{ content:' \\25BC'; }} tr.hidden {{ display:none; }} .col-sn {{ width:50px;color:var(--muted); }} .col-date {{ white-space:nowrap;color:var(--muted); }} .col-name {{ font-weight:600;color:var(--accent); }}
 .badge {{ font-size:11px; color:var(--muted); border:1px solid var(--border); border-radius:6px; padding:1px 6px; }} .use,.home,.col-kind {{ color:var(--muted); font-size:13px; }} .col-name a {{ color:inherit; text-decoration:none; }} .col-name a:hover {{ text-decoration:underline; }} .home {{ margin-left:8px; }} .use {{ margin-top:6px; }}
 .empty-state {{ padding:60px 20px; text-align:center; color:var(--muted); }}
 </style>
@@ -60,10 +60,12 @@ table {{ width:100%; border-collapse:collapse; text-align:left; }} th,td {{ padd
 <p class="subtitle">A daily log of new tools and apps added to Homebrew, found by diffing the full catalog each day.</p>
 <p class="status">Last updated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} local time; {len(entries)} entries tracked.</p>
 <div class="controls"><input id="searchInput" type="search" placeholder="Search software, descriptions, or use cases"><select id="dateFilter"><option value="all">All dates</option>{date_options}</select></div>
-<div class="table-container">{("<table><thead><tr><th>No.</th><th>Date</th><th>Type</th><th>Software</th><th>Description</th></tr></thead><tbody id=\"tableBody\">" + rows_html + "</tbody></table>") if entries else '<div class="empty-state"><p>No updates recorded yet.</p><p>The first Homebrew update will populate this table.</p></div>'}</div>
+<div class="table-container">{("<table><thead><tr><th data-col=\"0\" data-num=\"1\">No.</th><th data-col=\"1\">Date</th><th data-col=\"2\">Type</th><th data-col=\"3\">Software</th><th data-col=\"4\">Description</th></tr></thead><tbody id=\"tableBody\">" + rows_html + "</tbody></table>") if entries else '<div class="empty-state"><p>No updates recorded yet.</p><p>The first Homebrew update will populate this table.</p></div>'}</div>
 </main><script>
 const search=document.getElementById('searchInput'), date=document.getElementById('dateFilter');
 function filter() {{ const q=search.value.toLowerCase(), d=date.value; document.querySelectorAll('#tableBody tr').forEach(row => row.classList.toggle('hidden', !row.textContent.toLowerCase().includes(q) || (d !== 'all' && row.dataset.date !== d))); }}
+const ths=document.querySelectorAll('th[data-col]');
+ths.forEach(th => th.addEventListener('click', () => {{ const c=+th.dataset.col, num=th.dataset.num==='1', asc=!th.classList.contains('asc'); ths.forEach(t=>t.classList.remove('asc','desc')); th.classList.add(asc?'asc':'desc'); const body=document.getElementById('tableBody'); const rows=[...body.rows]; const key=r=>{{ const t=r.cells[c].textContent.trim(); return num?parseInt(t,10):t.toLowerCase(); }}; rows.sort((a,b)=>{{ const x=key(a), y=key(b); return (x<y?-1:x>y?1:0)*(asc?1:-1); }}); rows.forEach(r=>body.appendChild(r)); }}));
 search.addEventListener('input', filter); date.addEventListener('change', filter);
 </script></body></html>'''
     with open(output_file, "w", encoding="utf-8") as f:
