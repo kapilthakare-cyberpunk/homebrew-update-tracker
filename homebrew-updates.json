@@ -3783,5 +3783,810 @@
     "name": "yuzeguitarist-deck",
     "desc": "Clipboard manager",
     "homepage": "https://deckclip.app/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "acryl",
+    "desc": "Build agentic apps from plugins: ACRYL Control Center and its launcher",
+    "homepage": "https://acryl.dev"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "ast-bro",
+    "desc": "Fast AST-based code navigation, search, rewrite, and log squeezing",
+    "homepage": "https://github.com/aeroxy/ast-bro"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "cadcraft-cli",
+    "desc": "Headless CADCraft CLI and MCP server to inspect, convert and script drawings",
+    "homepage": "https://getartcraft.com/apps/cadcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "cgreen",
+    "desc": "Modern, readable & portable unit testing & mocking for C and C++",
+    "homepage": "https://github.com/cgreen-devs/cgreen"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "cli-printing-press",
+    "desc": "Generate Go CLIs and MCP servers from OpenAPI specs and API docs",
+    "homepage": "https://github.com/mvanhorn/cli-printing-press"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "cloudflare-cli",
+    "desc": "Official CLI for the Cloudflare API and developer platform",
+    "homepage": "https://developers.cloudflare.com/cf/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "cve-lite-cli",
+    "desc": "Vulnerability scanner for JavaScript and TypeScript dependencies",
+    "homepage": "https://owasp.org/cve-lite-cli"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "darkline-cli",
+    "desc": "Command-line tools for PDFs",
+    "homepage": "https://anoma.ly/darkline/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "darnit",
+    "desc": "MCP server and CLI for declarative compliance auditing of software projects",
+    "homepage": "https://github.com/darnitdevorg/darnit"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "deckcraft-cli",
+    "desc": "Headless DeckCraft CLI and MCP server to convert and script presentations",
+    "homepage": "https://getartcraft.com/apps/deckcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "dogwood",
+    "desc": "Check, format, and replay Dogwood policies",
+    "homepage": "https://github.com/dogwood-policy/dogwood"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "effectcraft-cli",
+    "desc": "Headless EffectCraft motion graphics renderer and scripting tool, with MCP",
+    "homepage": "https://getartcraft.com/apps/effectcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "f5c",
+    "desc": "Methylation calling and event alignment for nanopore sequencing data",
+    "homepage": "https://hasindu2008.github.io/f5c/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "figcraft-cli",
+    "desc": "Headless FigCraft design tool to inspect, export and script files, with MCP",
+    "homepage": "https://getartcraft.com/apps/figcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "google-colab-cli",
+    "desc": "Command-line interface for Google Colab",
+    "homepage": "https://github.com/googlecolab/google-colab-cli"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "hisat2",
+    "desc": "Graph-based alignment to a population of genomes",
+    "homepage": "https://daehwankimlab.github.io/hisat2/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "lux-cli",
+    "desc": "Luxurious package manager for Lua and Luau",
+    "homepage": "https://lux.lumen-labs.org"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "materialcraft-cli",
+    "desc": "Headless MaterialCraft CLI and MCP server to cook, export and render materials",
+    "homepage": "https://getartcraft.com/apps/materialcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "mddog",
+    "desc": "GitHub-style terminal Markdown viewer with big headings, diagrams, and math",
+    "homepage": "https://github.com/qu8n/mddog"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "multiqc",
+    "desc": "Aggregate bioinformatics analysis results across many samples into one report",
+    "homepage": "https://multiqc.info/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "pynitrokey",
+    "desc": "Python client for Nitrokey devices",
+    "homepage": "https://github.com/Nitrokey/pynitrokey"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "pyperf",
+    "desc": "Toolkit to run Python benchmarks",
+    "homepage": "https://pyperf.readthedocs.io/en/latest/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "python-sbom",
+    "desc": "SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels",
+    "homepage": "https://python-sbom.readthedocs.io/en/latest/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "rclip",
+    "desc": "Local, offline image search for the terminal",
+    "homepage": "https://github.com/yurijmikhalevich/rclip"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "rungvx",
+    "desc": "Run unmodified Linux containers and ELF64 binaries in an unprivileged process",
+    "homepage": "https://github.com/gfire-sigs/gvx"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "runyte",
+    "desc": "Terminal workspace built around a modal text editor",
+    "homepage": "https://runyte.com"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "seven-kingdoms-ambition",
+    "desc": "Real-time strategy game, based on 7K:AA by Trevor Chan of Enlight Software",
+    "homepage": "https://sourceforge.net/projects/seven-kingdoms-ambition/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "sleepytoken",
+    "desc": "Schedule overnight tasks for AI coding agents",
+    "homepage": "https://github.com/erkamyaman/sleepytoken"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "soundcraft-cli",
+    "desc": "Headless SoundCraft CLI and MCP server to edit, convert and bounce audio",
+    "homepage": "https://getartcraft.com/apps/soundcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "taxonkit",
+    "desc": "NCBI taxonomy toolkit",
+    "homepage": "https://bioinf.shenwei.me/taxonkit/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "terrahour",
+    "desc": "World clock for the terminal with a day and night map and a 24-hour timeline",
+    "homepage": "https://acoci86.github.io/terrahour/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "textql",
+    "desc": "Execute SQL against structured text like CSV or TSV",
+    "homepage": "https://dinedal.github.io/textql/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "texturecraft-cli",
+    "desc": "Headless TextureCraft CLI and MCP server to build, bake and export textures",
+    "homepage": "https://getartcraft.com/apps/texturecraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "tgv",
+    "desc": "Terminal genome browser with vim-like motions",
+    "homepage": "https://github.com/zeqianli/tgv"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "tokedex",
+    "desc": "Administrative CLI for self-hosted Tokedex LLM gateways",
+    "homepage": "https://tokedex.artificialanalysis.ai/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "workerd",
+    "desc": "JavaScript and WebAssembly runtime for Cloudflare Workers",
+    "homepage": "https://github.com/cloudflare/workerd"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "zensical",
+    "desc": "Modern static site generator by the Material for MkDocs team",
+    "homepage": "https://zensical.org/docs/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "formula",
+    "name": "zshireki",
+    "desc": "Inline Zsh history search widget replacing Ctrl+R",
+    "homepage": "https://zshireki.zthxxx.me"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "atomic-chat",
+    "desc": "Chat client and local inference server for large language models",
+    "homepage": "https://atomic.chat/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "auracle-x",
+    "desc": "Control iConnectivity Audio Devices",
+    "homepage": "https://www.iconnectivity.com/auracle-x-series"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "autoclip",
+    "desc": "Create video highlights and compilations with AI",
+    "homepage": "https://autoclip.tv/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "backglow",
+    "desc": "Menu bar app to control the glowing logo on the MacBook Pro",
+    "homepage": "https://backglow.app/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "betterwispr",
+    "desc": "Voice dictation and meeting notes",
+    "homepage": "https://betterwispr.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "chatcut",
+    "desc": "Video editor controlled through chat",
+    "homepage": "https://chatcut.io/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "chatterfly",
+    "desc": "AI voice input assistant",
+    "homepage": "https://chatterfly.tencent.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "claude-duet",
+    "desc": "Anthropic's AI agent desktop app",
+    "homepage": "https://claude.com/product/claude-duet"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "crossdesk",
+    "desc": "Remote desktop software",
+    "homepage": "https://www.crossdesk.cn/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "crypt",
+    "desc": "Email client",
+    "homepage": "https://anoma.ly/crypt/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "dante-virtual-soundcard",
+    "desc": "Software audio interface for Dante audio networks",
+    "homepage": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "darkline",
+    "desc": "PDF reader and editor",
+    "homepage": "https://anoma.ly/darkline/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "dawn",
+    "desc": "Minecraft launcher and client",
+    "homepage": "https://dawn.gg/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "dbcode",
+    "desc": "Database client for SQL and NoSQL databases",
+    "homepage": "https://dbcode.io/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "decimator-ucp",
+    "desc": "Utility to control and update Decimator Converters",
+    "homepage": "https://decimator.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "diffcode",
+    "desc": "Git diff viewer and commit tool",
+    "homepage": "https://ihou.github.io/DiffCode/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "doubao-cli",
+    "desc": "Command-line interface for Doubao AI",
+    "homepage": "https://www.doubao.com/work/docs/zh-cn/doubao-cli"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "drivecraft",
+    "desc": "Sync client for OneDrive, Dropbox, Box and other cloud storage services",
+    "homepage": "https://drivecraft.fabrizioballiano.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "easyeda-pro",
+    "desc": "PCB and schematic design tool",
+    "homepage": "https://pro.easyeda.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "editroom",
+    "desc": "Video editor",
+    "homepage": "https://robbietilton.com/editroom"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "ego-lite",
+    "desc": "Browser for AI agents to run web automation",
+    "homepage": "https://lite.ego.app/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "ellipsus",
+    "desc": "Collaborative writing tool",
+    "homepage": "https://ellipsus.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "enttec-emu",
+    "desc": "Set up and manage ENTTEC DMX devices",
+    "homepage": "https://www.enttec.com.au/product/dmx-lighting-control-software/emu-sound-to-light-controller/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "enviouswispr",
+    "desc": "On-device voice dictation and meeting notes",
+    "homepage": "https://enviouswispr.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "fenn",
+    "desc": "File manager",
+    "homepage": "https://www.usefenn.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-google-sans-gurage",
+    "desc": "Sans serif typeface for Ethiopic and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesansgurage"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-google-sans-khmer-loopless",
+    "desc": "Sans serif typeface for Khmer and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesanskhmerloopless"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-google-sans-lao-loopless",
+    "desc": "Sans serif typeface for Lao and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesanslaoloopless"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-google-sans-thai-loopless",
+    "desc": "Sans serif typeface for Thai and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-mengshen-serif",
+    "desc": "Chinese typeface with pinyin pronunciation guides",
+    "homepage": "https://github.com/21d4e/Mengshen-pinyin-font"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-metropolitan-line",
+    "desc": "Sans serif typeface",
+    "homepage": "https://github.com/googlefonts/metropolitan-line"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-nerdwand-mono",
+    "desc": "Nordwand Mono patched with Nerd Fonts developer icons",
+    "homepage": "https://github.com/tywr/Nordwand-Mono/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "font-sistype",
+    "desc": "Sans serif typeface by Florencia Sisti",
+    "homepage": "https://github.com/googlefonts/sistype"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "freebuff",
+    "desc": "AI coding assistant",
+    "homepage": "https://freebuff.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "fritax-2025",
+    "desc": "Tax declaration for the canton of Fribourg for the fiscal year 2025",
+    "homepage": "https://www.fr.ch/impots/personnes-physiques/fritax/telecharger-fritax"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "gp-connect",
+    "desc": "Unofficial GlobalProtect VPN client",
+    "homepage": "https://gpgui.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "gwscli",
+    "desc": "Command-line interface for Google Workspace",
+    "homepage": "https://developers.google.com/workspace/guides/workspace-cli"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "hark",
+    "desc": "AI assistant",
+    "homepage": "https://hark.com/mac"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "hermes-conduit",
+    "desc": "Desktop client for Hermes Agent",
+    "homepage": "https://hermesconduit.app/desktop/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "inputconfig",
+    "desc": "Input mapper for game controllers, keyboards, mice and MIDI devices",
+    "homepage": "https://inputconfig.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "interviewman",
+    "desc": "AI interview assistant",
+    "homepage": "https://interviewman.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "kettu",
+    "desc": "Workspace for running multiple coding agents side by side",
+    "homepage": "https://www.kettu.sh/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "kubetail-app",
+    "desc": "AI-first monitoring and troubleshooting app for Kubernetes",
+    "homepage": "https://www.kubetail.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "loomfy",
+    "desc": "On-device meeting transcription and AI summaries",
+    "homepage": "https://loomfy.ai/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "loopcraft",
+    "desc": "Music production studio and beat maker",
+    "homepage": "https://github.com/storytold/loopcraft"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "lutris",
+    "desc": "Video game manager and launcher",
+    "homepage": "https://lutris.net/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "magnitude",
+    "desc": "AI inference engine",
+    "homepage": "https://magnitude.dev/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "mcpsafari",
+    "desc": "MCP server for Safari browser automation",
+    "homepage": "https://github.com/Epistates/MCPSafari"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "meta-quest-virtual-display",
+    "desc": "Remote desktop companion app for Meta Quest headsets",
+    "homepage": "https://www.meta.com/quest/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "mrbizarro-phosphene",
+    "desc": "AI video, image, speech and music generator",
+    "homepage": "https://phosphene.video/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "msty-handy",
+    "desc": "Collection of offline utilities",
+    "homepage": "https://handy.msty.ai/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "myagents",
+    "desc": "AI assistant and task automation workbench",
+    "homepage": "https://myagents.io/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "ntfstool-pro",
+    "desc": "Utility that provides NTFS read and write support",
+    "homepage": "https://ntfstool.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "omnigent",
+    "desc": "Run and orchestrate AI coding agents",
+    "homepage": "https://omnigent.ai/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "op-studio",
+    "desc": "Vector design, prototyping and 3D modelling tool",
+    "homepage": "https://op.zseven.tech/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "paperweight",
+    "desc": "Inbox scanner for finding personal data held by companies",
+    "homepage": "https://www.paperweight.email/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "parallel-code",
+    "desc": "Workspace for running coding agents in parallel git worktrees",
+    "homepage": "https://parallelcode.app/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "patchy",
+    "desc": "Layered image editor",
+    "homepage": "https://github.com/SethRobinson/Patchy"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "pi-roam",
+    "desc": "Shared workspace for AI agents",
+    "homepage": "https://pi.dev/roam"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "pickle-app",
+    "desc": "Personal AI agent",
+    "homepage": "https://pickle.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "protonplus",
+    "desc": "Compatibility tool manager for Linux gaming",
+    "homepage": "https://protonplus.vysp3r.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "punkto",
+    "desc": "Menu bar item hider",
+    "homepage": "https://www.getthaw.app/punkto"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "raycast-agents",
+    "desc": "Client for AI coding agents",
+    "homepage": "https://www.raycast.com/agents"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "removemacai",
+    "desc": "Turns off Apple Intelligence and removes its models",
+    "homepage": "https://github.com/omlahore/RemoveMacAI"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "rscode",
+    "desc": "Code editor",
+    "homepage": "https://rscode.app/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "runcat-neo",
+    "desc": "Menu bar system monitor using a running cat animation",
+    "homepage": "https://runcat-dev.github.io/RunCatNeo/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "snug",
+    "desc": "Virtual display manager for remote desktop from phones and tablets",
+    "homepage": "https://github.com/zephyr4123/snug"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "stencil-tern",
+    "desc": "Terminal emulator",
+    "homepage": "https://stencil.so/tern"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "strata-files",
+    "desc": "Dual-pane file manager",
+    "homepage": "https://stratafiles.app/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "studiolink",
+    "desc": "SIP application to create high quality Audio over IP (AoIP) connections",
+    "homepage": "https://studio-link.de/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "suzuri",
+    "desc": "Writing environment built on Zed",
+    "homepage": "https://suzuri.ai/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "tally-arbiter",
+    "desc": "Camera tally light system",
+    "homepage": "https://www.tallyarbiter.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "tauon",
+    "desc": "Music player",
+    "homepage": "https://tauonmusicbox.rocks/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "tavotto",
+    "desc": "Scientific figure editor",
+    "homepage": "https://www.tavotto.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "vmpal",
+    "desc": "Virtual machine manager",
+    "homepage": "https://vmpal.com/"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "webspace",
+    "desc": "Site-specific browser for web apps",
+    "homepage": "https://github.com/theoden8/webspace_app"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "cask",
+    "name": "yab",
+    "desc": "Web browser with built-in AI agents",
+    "homepage": "https://yetanotherbrowser.com/"
   }
 ]
