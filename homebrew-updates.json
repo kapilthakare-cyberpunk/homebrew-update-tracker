@@ -4588,5 +4588,40 @@
     "name": "yab",
     "desc": "Web browser with built-in AI agents",
     "homepage": "https://yetanotherbrowser.com/"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "formula",
+    "name": "anicraft-cli",
+    "desc": "Headless AniCraft CLI and MCP server to inspect, render and export animations",
+    "homepage": "https://getartcraft.com/apps/anicraft"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "cask",
+    "name": "nomachine-player",
+    "desc": "Remote desktop software",
+    "homepage": "https://www.nomachine.com/"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "cask",
+    "name": "omlx",
+    "desc": "LLM inference server for Apple silicon",
+    "homepage": "https://omlx.ai/"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "cask",
+    "name": "omni",
+    "desc": "Semantic file search",
+    "homepage": "https://hanxiao.io/omni/"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "cask",
+    "name": "skyfall",
+    "desc": "Computer-use agent that runs on local models",
+    "homepage": "https://skyfallmac.github.io/"
   }
 ]
