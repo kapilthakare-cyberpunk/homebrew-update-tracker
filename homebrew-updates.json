@@ -4623,5 +4623,33 @@
     "name": "skyfall",
     "desc": "Computer-use agent that runs on local models",
     "homepage": "https://skyfallmac.github.io/"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "cask",
+    "name": "druva-insync",
+    "desc": "Endpoint backup client",
+    "homepage": "https://www.druva.com/"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "cask",
+    "name": "empryo",
+    "desc": "AI coding agent",
+    "homepage": "https://empryo.com/"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "cask",
+    "name": "githalo",
+    "desc": "Git client for multi-repository projects",
+    "homepage": "https://github.com/chobitsX/githalo"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "cask",
+    "name": "rooftop",
+    "desc": "Voice chat and screen sharing",
+    "homepage": "https://rooftop.gg/"
   }
 ]
