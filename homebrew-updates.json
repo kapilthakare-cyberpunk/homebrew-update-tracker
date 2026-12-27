@@ -4700,5 +4700,26 @@
     "name": "magic-switch",
     "desc": "Switch Bluetooth keyboards, mice and trackpads between computers",
     "homepage": "https://github.com/MegaManSec/magic-switch"
+  },
+  {
+    "date": "2026-12-27",
+    "kind": "cask",
+    "name": "dictator",
+    "desc": "Telegram AI agent and dictation tool",
+    "homepage": "https://macos.telegram.org/dictator/"
+  },
+  {
+    "date": "2026-12-27",
+    "kind": "cask",
+    "name": "openbot",
+    "desc": "Desktop workspace for persistent AI agents",
+    "homepage": "https://openbot.run/"
+  },
+  {
+    "date": "2026-12-27",
+    "kind": "cask",
+    "name": "pixivbiu-app",
+    "desc": "Pixiv artwork browser and downloader",
+    "homepage": "https://biu.tls.moe/"
   }
 ]
