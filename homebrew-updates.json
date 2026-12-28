@@ -4763,5 +4763,19 @@
     "name": "shiyin",
     "desc": "Meeting recorder and transcription tool",
     "homepage": "https://shiyin.weibuilds.com/"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "cask",
+    "name": "capybar",
+    "desc": "Menu bar manager",
+    "homepage": "https://github.com/stepn1k/CapyBar"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "cask",
+    "name": "egron",
+    "desc": "Firewall and network monitor",
+    "homepage": "https://getegron.com/"
   }
 ]
