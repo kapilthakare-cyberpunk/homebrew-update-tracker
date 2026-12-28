@@ -4721,5 +4721,47 @@
     "name": "pixivbiu-app",
     "desc": "Pixiv artwork browser and downloader",
     "homepage": "https://biu.tls.moe/"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "formula",
+    "name": "libglvnd",
+    "desc": "GL Vendor-Neutral Dispatch library",
+    "homepage": "https://gitlab.freedesktop.org/glvnd/libglvnd"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "formula",
+    "name": "libkrun@1",
+    "desc": "Dynamic library providing KVM-based process isolation capabilities",
+    "homepage": "https://github.com/libkrun/libkrun"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "formula",
+    "name": "libkrunfw@5",
+    "desc": "Dynamic library bundling the guest payload consumed by libkrun",
+    "homepage": "https://github.com/libkrun/libkrunfw"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "cask",
+    "name": "flectar-mail",
+    "desc": "Email client",
+    "homepage": "https://flectar.com/mail/"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "cask",
+    "name": "holeberry",
+    "desc": "Menu bar app to monitor and control Pi-hole instances",
+    "homepage": "https://github.com/pedrovieira/Holeberry"
+  },
+  {
+    "date": "2026-12-28",
+    "kind": "cask",
+    "name": "shiyin",
+    "desc": "Meeting recorder and transcription tool",
+    "homepage": "https://shiyin.weibuilds.com/"
   }
 ]
