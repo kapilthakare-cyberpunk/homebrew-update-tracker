@@ -4812,5 +4812,19 @@
     "name": "vtracer-cli",
     "desc": "Convert raster images to vector graphics",
     "homepage": "https://github.com/visioncortex/vtracer"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "formula",
+    "name": "ada",
+    "desc": "Headless coding agent for editors, shells and CI",
+    "homepage": "https://ada.agi.li/"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "cask",
+    "name": "longbridge",
+    "desc": "Stock trading platform",
+    "homepage": "https://longbridge.com/desktop"
   }
 ]
