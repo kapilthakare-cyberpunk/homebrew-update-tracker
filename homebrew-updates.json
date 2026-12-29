@@ -4777,5 +4777,40 @@
     "name": "egron",
     "desc": "Firewall and network monitor",
     "homepage": "https://getegron.com/"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "formula",
+    "name": "libuuid",
+    "desc": "Universally unique id library",
+    "homepage": "https://en.wikipedia.org/wiki/Util-linux"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "formula",
+    "name": "nless",
+    "desc": "TUI pager for exploring and analyzing tabular data",
+    "homepage": "https://github.com/mpryor/nless"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "formula",
+    "name": "ruby@4.0",
+    "desc": "Powerful, clean, object-oriented scripting language",
+    "homepage": "https://www.ruby-lang.org/"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "formula",
+    "name": "stronghold",
+    "desc": "Securely configure your Mac from the terminal",
+    "homepage": "https://github.com/alichtman/stronghold"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "formula",
+    "name": "vtracer-cli",
+    "desc": "Convert raster images to vector graphics",
+    "homepage": "https://github.com/visioncortex/vtracer"
   }
 ]
