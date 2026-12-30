@@ -4875,5 +4875,12 @@
     "name": "stremio-native",
     "desc": "Media centre",
     "homepage": "https://www.stremio.com/"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "formula",
+    "name": "sculta",
+    "desc": "Headless 3D modelling engine and MCP server for AI agents",
+    "homepage": "https://github.com/wrong-nebula/sculta"
   }
 ]
