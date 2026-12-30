@@ -4826,5 +4826,54 @@
     "name": "longbridge",
     "desc": "Stock trading platform",
     "homepage": "https://longbridge.com/desktop"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "formula",
+    "name": "libblkid",
+    "desc": "Block device identification library",
+    "homepage": "https://en.wikipedia.org/wiki/Util-linux"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "cask",
+    "name": "elevenai",
+    "desc": "Meeting transcription and dictation tool",
+    "homepage": "https://elevenlabs.io/elevenai"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "cask",
+    "name": "elyx",
+    "desc": "Design tool for user interfaces",
+    "homepage": "https://elyx.design/"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "cask",
+    "name": "kurlo",
+    "desc": "API client",
+    "homepage": "https://kurlo.dev/"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "cask",
+    "name": "myxterm",
+    "desc": "Terminal and remote desktop client",
+    "homepage": "https://myxterm.org/"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "cask",
+    "name": "spaceeye",
+    "desc": "Live satellite imagery of Earth as desktop wallpaper",
+    "homepage": "https://spaceeye.app/"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "cask",
+    "name": "stremio-native",
+    "desc": "Media centre",
+    "homepage": "https://www.stremio.com/"
   }
 ]
