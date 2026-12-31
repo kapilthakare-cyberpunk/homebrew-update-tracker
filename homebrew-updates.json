@@ -4882,5 +4882,26 @@
     "name": "sculta",
     "desc": "Headless 3D modelling engine and MCP server for AI agents",
     "homepage": "https://github.com/wrong-nebula/sculta"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "formula",
+    "name": "libgit2@1.9",
+    "desc": "C library of Git core methods that is re-entrant and linkable",
+    "homepage": "https://libgit2.org/"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "formula",
+    "name": "purple",
+    "desc": "Terminal SSH manager and SSH config editor",
+    "homepage": "https://getpurple.sh"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "cask",
+    "name": "gigperformer",
+    "desc": "Audio plugin host for live performance",
+    "homepage": "https://gigperformer.com/"
   }
 ]
