@@ -4924,5 +4924,89 @@
     "name": "tart",
     "desc": "Run and manage Linux and macOS virtual machines",
     "homepage": "https://tart.run/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "formula",
+    "name": "blood",
+    "desc": "Self-hosting systems programming language",
+    "homepage": "https://blood-lang.org"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "115life",
+    "desc": "Client for the 115 cloud storage service",
+    "homepage": "https://115.com/product_cloud?service=pc"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "115wangpan",
+    "desc": "Client for the 115 cloud storage service",
+    "homepage": "https://115.com/product_wangpan"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "cursor-origin",
+    "desc": "Command-line interface for Cursor's Git forge",
+    "homepage": "https://cursor.com/origin"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "high-d",
+    "desc": "Interactive analysis of multivariate data with parallel coordinates",
+    "homepage": "https://www.high-d.com/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "meetingtranscriber",
+    "desc": "On-device meeting recorder and transcriber",
+    "homepage": "https://meetingtranscriber.app/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "pixeval",
+    "desc": "Pixiv client",
+    "homepage": "https://github.com/Pixeval/Pixeval"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "qingjian",
+    "desc": "Multilingual input method",
+    "homepage": "https://qingjian.app/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "stablyai-orca",
+    "desc": "IDE for AI coding agents",
+    "homepage": "https://orca.dev/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "surveyvisualizer",
+    "desc": "Visualisation of customer and employee survey results",
+    "homepage": "https://www.surveyvisualizer.com/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "treemap",
+    "desc": "Interactive visualisation of hierarchical data as treemaps",
+    "homepage": "https://www.treemap.com/"
+  },
+  {
+    "date": "2027-01-02",
+    "kind": "cask",
+    "name": "unifi-os-server",
+    "desc": "Self-hosted server for managing UniFi networks and devices",
+    "homepage": "https://ui.com/download/software/unifi-os-server"
   }
 ]
